@@ -1,0 +1,17 @@
+CARA MEMBUAT APK
+A. Android Studio: Open folder ini > tunggu sync > Build > Build APK(s).
+B. GitHub: upload semua isi folder (termasuk .github) ke repository > tab Actions > Build APK > unduh hasilnya.
+
+AKTIFKAN LAYAR MENGAMBANG DI HP
+1. Setelan > Tentang ponsel > ketuk "Nomor versi" 7 kali.
+2. Opsi pengembang > aktifkan "Aktifkan jendela bentuk bebas" (freeform) dan
+   "Paksa aktivitas agar ukurannya dapat diubah".
+3. Restart HP. Jadikan PoulXWINDOWS sebagai aplikasi Home.
+Tidak semua HP mendukung fitur ini.
+
+MENGAMBANG LEWAT SHIZUKU (tanpa root, Android 11+)
+1. Pasang aplikasi Shizuku (https://shizuku.rikka.app/download/).
+2. Jalankan Shizuku lewat "Wireless debugging" (ikuti petunjuk di aplikasinya), atau lewat root.
+3. Buka PoulXWINDOWS > Start > Aktifkan mengambang (Shizuku) > Izinkan > pilih menu itu lagi.
+4. Restart HP, jalankan Shizuku lagi (tanpa root harus diulang tiap restart).
+5. Ketuk ikon game untuk membukanya sebagai jendela.
